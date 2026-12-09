@@ -121,6 +121,8 @@ Click on the links below to see dedicated pages with detailed descriptions.
 
 * **[BMS Cell PID HIL Simulator](https://github.com/grzesiekk013/bms-cell-pid-hil-simulator)** – Hardware-in-the-Loop testing platform with bare-metal STM32 PID loop and Modern C++ telemetry parser. *(Under Construction)*
 
+* **[alarm-control-unit](https://github.com/grzesiekk013/alarm-control-unit)** - DIY alarm and entrance light controller on an ESP32-C3 Super Mini running Tasmota with Matter, integrated with Samsung SmartThings. Includes custom PCB and a 3D printed enclosure.
+
 ---
 <a name="certifications"></a>
 ## Certifications & Vocational Qualifications
@@ -132,6 +134,7 @@ Click on the links below to see dedicated pages with detailed descriptions.
 <a name="hobby"></a>
 ### Quick Hobby & Software Experiments
 *   **UAV Drone Build (A to Z):** Full mechanical and electrical build of an FPV drone. Modeled frame parts in Blender, 3D printed them, soldered the electronicts, and tuned Betaflight.
+* **[alarm-control-unit](https://github.com/grzesiekk013/alarm-control-unit)** - DIY alarm and entrance light controller on an ESP32-C3 Super Mini running Tasmota with Matter, integrated with Samsung SmartThings. Includes custom PCB and a 3D printed enclosure.
 *   **LUA GameDev Scripts:** Custom state machines and game logic, scripting scenarios and tests.
 *   **Project "Komputer" & The Legacy Batch Snake:** A monolithic text-based OS simulation built entirely in Windows Batch (`.bat`) at age 15–16, featuring 28 built-in apps (including a custom diary, calculator, and drawing tools). I have isolated the **2,000-line Snake game** module into a public repository. It was written with zero formal knowledge of loops or data structures, built purely via `GOTO` jumps and raw environment variables.  **[View the Legacy Batch Snake Repository](https://github.com/grzesiekk013/my-first-project)**
 
