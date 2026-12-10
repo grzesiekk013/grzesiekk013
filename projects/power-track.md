@@ -4,6 +4,8 @@
 *My Engineering Thesis at Gdynia Maritime University (Graduated with Honors, Grade: 5.5/A).*  
 An end-to-end, budget-friendly industrial energy monitoring system designed to bridge the gap between Operational Technology (OT) and Information Technology (IT). The platform automates energy data acquisition, detects anomalies, and visualizes power metrics in real time.
 
+More you can find here **[Link](https://github.com/grzesiekk013/power-track)**
+
 ---
 
 ## System Architecture: Client-Server-Worker

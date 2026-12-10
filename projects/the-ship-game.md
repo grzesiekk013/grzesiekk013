@@ -3,6 +3,8 @@
 
 A modernized, retro-themed digital desktop adaptation of the classic Battleship board game, featuring low-latency local network multiplayer and a smart heuristic AI opponent.
 
+More you can find here **[Link](https://github.com/grzesiekk013/the-thip-game)**
+
 ---
 
 > **My Role: Project Lead & Lead Software Architect**

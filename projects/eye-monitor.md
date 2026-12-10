@@ -3,6 +3,8 @@
 
 An advanced, end-to-end IoT ecosystem designed to track indoor environmental variables (air quality, CO2, temperature, humidity) that directly impact cognitive performance and study/work efficiency. The system automates real-time comfort optimization by triggering targeted alerts and actions when parameters exceed defined thresholds.
 
+More you can find here **[Link](https://github.com/grzesiekk013/eye)**
+
 ---
 
 > **My Role: Project Lead & Full-Stack Systems Architect**
