@@ -3,7 +3,7 @@
 
 I am a versatile Software and Hardware Engineer, graduate of Gdynia Maritime University (with a honors degreeL 5.5/A). I specalize in bridging the gap between physical hardware, low-level firmware and high-fidelity virtual simulations (Unreal Engine).
 
-> **More about me as a person:** From tearing apart electronics as a kid and brute-forcing a 4,800-line OS in Batch to wrenching on bikes and flashing custom firmware-check out my **[`about-me` repo](https://github.com/grzesiekk013/grzesiekk013/subpages/about-me)** for the full backstory & hardware gallery.
+> **More about me as a person:** From tearing apart electronics as a kid and brute-forcing a 4,800-line OS in Batch to wrenching on bikes and flashing custom firmware-check out my **[`about-me` repo](https://github.com/grzesiekk013/grzesiekk013/tree/main/subpages/about-me)** for the full backstory & hardware gallery.
 
 ---
 
