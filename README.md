@@ -125,6 +125,8 @@ Click on the links below to see dedicated pages with detailed descriptions.
 
 * **[alarm-control-unit](https://github.com/grzesiekk013/alarm-control-unit)** - DIY alarm and entrance light controller on an ESP32-C3 Super Mini running Tasmota with Matter, integrated with Samsung SmartThings. Includes custom PCB and a 3D printed enclosure.
 
+*   **Embedded C:** Look straight into the **[TIC-80 STM32 emu console](https://github.com/grzesiekk013/stm32-tic80-console)**
+
 ---
 <a name="certifications"></a>
 ## Certifications & Vocational Qualifications
@@ -153,6 +155,7 @@ Click on the links below to see dedicated pages with detailed descriptions.
 If you are here to quickly evaluate my programming proficiency and architectural style, here is a direct map to my best and most up-to-date source code showcases:
 
 *   **Modern C++ (C++17):** Look straight into the **[Mini-Redis Engine](https://github.com/grzesiekk013/mini-redis)** or **[Zero Copy Ring Packet](https://github.com/grzesiekk013/zero-copy-telemetry-ring-packet)** repo. It demonstrates how I handle C++ language.
+*   **Embedded C:** Look straight into the **[TIC-80 STM32 emu console](https://github.com/grzesiekk013/stm32-tic80-console)** 
 *   **Python Engineering:** Check out my **[PowerTrack (Engineering Thesis)](projects/power-track.md)** for a full-stack Django & SQL setup on embedded SBCs. See pico-worker/core and backend/PowerTrack/core.
 *   **My Coding Roots (Windows Batch):** Check out the **[Legacy Batch Snake Repo](https://github.com/grzesiekk013/my-first-project)**. This is a 2,000-line Snake game module extracted from a larger 4,800-line environment called "Komputer". I wrote it at age 15 with no formal programming skills - just pure trial and error, hacking together endless `IF` statements and `GOTO` jumps until it actually worked.
 --- 
